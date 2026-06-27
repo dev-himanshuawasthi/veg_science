@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VegScience Learn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+
+    <main class="app-shell">
+      <header class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Vegetable science studio</p>
+          <h1>Grow smarter with bite-sized knowledge.</h1>
+          <p class="hero-text">
+            Explore practical ideas in soil, seed biology, plant nutrition, pest control,
+            and harvest care through a modern guided learning experience.
+          </p>
+          <div class="hero-actions">
+            <a href="#explore" class="primary-btn">Start learning</a>
+            <a href="#quiz" class="secondary-btn">Try a quiz</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-pill">Today’s focus</div>
+          <h2>Healthy roots build resilient crops</h2>
+          <p>
+            When roots have oxygen, moisture, and balanced nutrients, vegetables perform
+            better and resist stress more easily.
+          </p>
+          <ul>
+            <li>Balanced soil structure</li>
+            <li>Organic matter support</li>
+            <li>Smart watering habits</li>
+          </ul>
+        </div>
+      </header>
+
+      <section id="explore" class="content-grid">
+        <div class="section-card">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Explore topics</p>
+              <h3>Choose a concept to learn</h3>
+            </div>
+            <input id="topic-search" type="text" placeholder="Search topics" />
+          </div>
+
+          <div id="topic-list" class="topic-grid"></div>
+        </div>
+
+        <aside class="section-card learning-card">
+          <div class="section-header compact">
+            <div>
+              <p class="eyebrow">Concept guide</p>
+              <h3 id="concept-title">Soil health</h3>
+            </div>
+            <span id="concept-badge" class="badge">Foundation</span>
+          </div>
+          <p id="concept-description" class="lead"></p>
+          <div class="info-list">
+            <h4>Key ideas</h4>
+            <ul id="concept-points"></ul>
+          </div>
+          <div class="info-list alt">
+            <h4>Why it matters</h4>
+            <p id="concept-why"></p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="quiz" class="content-grid quiz-grid">
+        <div class="section-card quiz-card">
+          <div class="section-header compact">
+            <div>
+              <p class="eyebrow">Quick quiz</p>
+              <h3>Test what you learned</h3>
+            </div>
+            <span id="quiz-score" class="badge">Score 0/3</span>
+          </div>
+          <div id="quiz-question" class="quiz-question"></div>
+          <div id="quiz-options" class="quiz-options"></div>
+          <p id="quiz-feedback" class="quiz-feedback"></p>
+          <button id="next-question" class="primary-btn hidden">Next question</button>
+        </div>
+
+        <div class="section-card glossary-card">
+          <div class="section-header compact">
+            <div>
+              <p class="eyebrow">Glossary</p>
+              <h3>Useful terms</h3>
+            </div>
+          </div>
+          <div class="glossary-list">
+            <div>
+              <h4>Organic matter</h4>
+              <p>Plant and animal residues that improve soil structure and feeding capacity.</p>
+            </div>
+            <div>
+              <h4>Germination</h4>
+              <p>The process where a seed begins to sprout and develop a seedling.</p>
+            </div>
+            <div>
+              <h4>Integrated pest management</h4>
+              <p>A balanced strategy using prevention, monitoring, and control methods.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
